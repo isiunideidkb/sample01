@@ -7,7 +7,7 @@
 .section head,"ax"
 .byte 0x55
 .byte 0xAA
-.section init_route
+.section init_route,"ax"
   movw $0x114,%dx
   mov %cs:(2),%dx
   cmp $0x0114,%dx
@@ -52,3 +52,4 @@ initialize_h32:
     loop *%ax
     lret
 
+#todo padding
